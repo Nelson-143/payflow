@@ -1,0 +1,1 @@
+<?php /**PATH C:\rstoresV1R\payflow\resources\views\layouts\app.blade.php ENDPATH**/ ?>

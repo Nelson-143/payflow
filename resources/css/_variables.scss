@@ -1,0 +1,32 @@
+// PayFlow Color Theme
+// Primary: PayFlow Green (#4ba600)
+// Secondary: Black text (#000), White background (#fff)
+// Hover: Darker green (#367800)
+
+// Override Bootstrap/Tabler colors
+$primary: #4ba600 !default;
+$secondary: #000000 !default;
+$white: #ffffff !default;
+$black: #000000 !default;
+
+// Legacy variable names retained for compatibility, now mapped to PayFlow green.
+$cosmic-orange: #4ba600 !default;
+$cosmic-orange-dark: #367800 !default;
+$cosmic-orange-rgb: 75, 166, 0 !default;
+$cosmic-orange-dark-rgb: 54, 120, 0 !default;
+
+// Theme colors map
+$theme-colors: (
+  "primary": $cosmic-orange,
+  "secondary": $black,
+  "success": #2fb344,
+  "info": #4299e1,
+  "warning": $cosmic-orange,
+  "danger": #d63939,
+  "light": $white,
+  "dark": $black,
+) !default;
+
+// Link colors
+$link-color: $cosmic-orange !default;
+$link-hover-color: $cosmic-orange-dark !default;

@@ -1,0 +1,41 @@
+/* PayFlow brand theme — white, black and #4ba600. */
+:root, [data-bs-theme=light], [data-bs-theme=dark] {
+    --tblr-primary: #4ba600;
+    --tblr-primary-rgb: 75, 166, 0;
+    --tblr-primary-lt: #edf7e5;
+    --tblr-primary-lt-rgb: 237, 247, 229;
+    --tblr-primary-dark: #367800;
+    --tblr-primary-dark-rgb: 54, 120, 0;
+    --tblr-link-color: #4ba600;
+    --tblr-link-hover-color: #367800;
+    --tblr-orange: #4ba600;
+    --tblr-orange-rgb: 75, 166, 0;
+    --tblr-orange-lt: #edf7e5;
+    --tblr-orange-lt-rgb: 237, 247, 229;
+    --tblr-warning: #4ba600;
+    --tblr-warning-rgb: 75, 166, 0;
+    --tblr-warning-lt: #edf7e5;
+    --tblr-warning-lt-rgb: 237, 247, 229;
+}
+
+.btn-primary:hover, .btn-primary:focus,
+.btn-warning:hover, .btn-warning:focus {
+    color: #fff !important;
+    background-color: #367800 !important;
+    border-color: #367800 !important;
+}
+
+a:hover, .link-primary:hover { color: #367800 !important; }
+.nav-link.active, .navbar-nav .nav-link.active { color: #4ba600 !important; }
+.list-group-item-action:hover { color: #367800; background-color: #edf7e5; }
+.list-group-item.active { color: #fff; background-color: #4ba600; border-color: #4ba600; }
+
+.badge.bg-primary, .bg-primary-lt,
+.badge.bg-warning-lt, .bg-warning-lt,
+.badge.bg-orange-lt, .bg-orange-lt { background-color: #edf7e5 !important; }
+.badge.bg-warning, .bg-warning, .badge.bg-orange, .bg-orange { background-color: #4ba600 !important; color: #fff !important; }
+.text-primary, .text-warning, .text-orange { color: #4ba600 !important; }
+.btn-outline-warning, .btn-outline-orange { color: #4ba600 !important; border-color: #4ba600 !important; }
+.btn-outline-warning:hover, .btn-outline-orange:hover { color: #fff !important; background: #4ba600 !important; }
+.progress-bar, .loader-dots span { background-color: #4ba600 !important; }
+.loader-text { color: #367800 !important; }
